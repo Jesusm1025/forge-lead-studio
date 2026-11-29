@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-28T20:49:56Z",
+  "updated_at": "2026-11-29T21:13:48Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -104,10 +104,18 @@
           "to": "office@roofroyale.com",
           "sent_at": "2026-11-25T15:08:21Z",
           "date_utc": "2026-11-25"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick mobile note on roofroyale.com",
+          "to": "office@roofroyale.com",
+          "sent_at": "2026-11-29T21:13:47Z",
+          "date_utc": "2026-11-29"
         }
       ],
-      "last_sent_at": "2026-11-25T15:08:21Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-11-29T21:13:47Z",
+      "last_sent_step": 3,
       "telemetry_enabled": true,
       "demo_views": 8,
       "max_step_reached": 1,
@@ -167,10 +175,18 @@
           "to": "info@buddysroofing.com",
           "sent_at": "2026-11-25T15:08:18Z",
           "date_utc": "2026-11-25"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on buddysroofing.com",
+          "to": "info@buddysroofing.com",
+          "sent_at": "2026-11-29T21:13:42Z",
+          "date_utc": "2026-11-29"
         }
       ],
-      "last_sent_at": "2026-11-25T15:08:18Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-11-29T21:13:42Z",
+      "last_sent_step": 3,
       "telemetry_enabled": true,
       "demo_views": 7,
       "max_step_reached": 1,
@@ -293,11 +309,11 @@
       "last_sent_at": "2026-11-26T22:12:44Z",
       "last_sent_step": 2,
       "telemetry_enabled": true,
-      "demo_views": 6,
+      "demo_views": 7,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-27T22:07:55.225Z",
+      "last_viewed_at": "2026-11-29T07:48:00.226Z",
       "vertical": "roofing"
     },
     {
@@ -407,16 +423,24 @@
           "sent_at": "2026-11-25T23:25:00Z",
           "date_utc": "2026-11-25",
           "channel": "manual_hot_view"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick speed note on drs-roofing.com",
+          "to": "info@drs-roofing.com",
+          "sent_at": "2026-11-29T21:13:45Z",
+          "date_utc": "2026-11-29"
         }
       ],
-      "last_sent_at": "2026-11-25T23:25:00Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-11-29T21:13:45Z",
+      "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 16,
+      "demo_views": 18,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-27T09:17:44.667Z",
+      "last_viewed_at": "2026-11-29T07:53:43.514Z",
       "last_view_alerted_views": 1,
       "current_step": 2,
       "step_2_sent_at": "2026-11-25T23:25:00Z",
@@ -1219,11 +1243,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:48Z",
       "last_sent_step": 2,
-      "demo_views": 5,
+      "demo_views": 8,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-25T20:25:51.533Z",
+      "last_viewed_at": "2026-11-29T19:11:03.335Z",
       "vertical": "roofing"
     },
     {
@@ -1280,11 +1304,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:51Z",
       "last_sent_step": 2,
-      "demo_views": 4,
+      "demo_views": 7,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-25T17:27:31.407Z",
+      "last_viewed_at": "2026-11-29T13:14:06.020Z",
       "vertical": "roofing"
     },
     {
@@ -1463,11 +1487,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:55Z",
       "last_sent_step": 2,
-      "demo_views": 5,
+      "demo_views": 10,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-25T19:35:53.612Z",
+      "last_viewed_at": "2026-11-29T20:26:50.503Z",
       "vertical": "roofing"
     },
     {
@@ -1524,11 +1548,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:47Z",
       "last_sent_step": 2,
-      "demo_views": 4,
+      "demo_views": 5,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-25T18:44:41.124Z",
+      "last_viewed_at": "2026-11-28T20:50:28.804Z",
       "vertical": "roofing"
     },
     {
@@ -1585,11 +1609,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:54Z",
       "last_sent_step": 2,
-      "demo_views": 5,
+      "demo_views": 7,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T09:10:28.894Z",
+      "last_viewed_at": "2026-11-28T20:50:26.519Z",
       "vertical": "roofing"
     },
     {
@@ -1646,11 +1670,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:54Z",
       "last_sent_step": 2,
-      "demo_views": 3,
+      "demo_views": 4,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-25T18:44:58.224Z",
+      "last_viewed_at": "2026-11-29T13:35:39.627Z",
       "vertical": "roofing"
     },
     {
@@ -1762,11 +1786,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:53Z",
       "last_sent_step": 2,
-      "demo_views": 8,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T02:51:26.235Z",
+      "last_viewed_at": "2026-11-29T14:45:11.484Z",
       "vertical": "roofing"
     },
     {
@@ -1823,11 +1847,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:52Z",
       "last_sent_step": 2,
-      "demo_views": 9,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-26T22:53:57.510Z",
+      "last_viewed_at": "2026-11-29T13:15:03.970Z",
       "vertical": "roofing"
     },
     {
@@ -1884,11 +1908,11 @@
       ],
       "last_sent_at": "2026-11-28T20:49:50Z",
       "last_sent_step": 2,
-      "demo_views": 8,
+      "demo_views": 11,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T06:35:28.098Z",
+      "last_viewed_at": "2026-11-29T20:22:28.699Z",
       "vertical": "roofing"
     },
     {
@@ -1935,17 +1959,25 @@
           "to": "admin@servicesmith.com",
           "sent_at": "2026-11-26T22:12:53Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your navy-and-terracotta Service Smith, L.L.C. HVAC demo",
+          "to": "admin@servicesmith.com",
+          "sent_at": "2026-11-29T21:13:48Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "c1408d74-54bd-4ba0-8838-3ecf17a3e749",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 12,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T11:51:20.654Z",
-      "last_sent_at": "2026-11-26T22:12:53Z",
-      "last_sent_step": 1
+      "last_viewed_at": "2026-11-29T13:45:06.664Z",
+      "last_sent_at": "2026-11-29T21:13:48Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_phoenix_reliable-air",
@@ -1991,17 +2023,25 @@
           "to": "info@reliableairaz.com",
           "sent_at": "2026-11-26T22:12:52Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your royal-and-sky-blue Reliable Air LLC HVAC demo",
+          "to": "info@reliableairaz.com",
+          "sent_at": "2026-11-29T21:13:46Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 78,
+      "demo_views": 85,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T17:56:00.434Z",
-      "last_sent_at": "2026-11-26T22:12:52Z",
-      "last_sent_step": 1
+      "last_viewed_at": "2026-11-29T18:05:11.739Z",
+      "last_sent_at": "2026-11-29T21:13:46Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_phoenix_mark-daniels-ac",
@@ -2047,17 +2087,25 @@
           "to": "Service@markdanielsac.com",
           "sent_at": "2026-11-26T22:12:51Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your steel-blue-and-crimson Mark Daniels Air Conditioning & Heating HVAC d",
+          "to": "Service@markdanielsac.com",
+          "sent_at": "2026-11-29T21:13:45Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "5e012aec-33da-4cd4-905c-d7f37d7e6996",
       "deployed_at": "2026-11-26T00:43:45Z",
-      "demo_views": 8,
+      "demo_views": 9,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T13:18:11.452Z",
-      "last_sent_at": "2026-11-26T22:12:51Z",
-      "last_sent_step": 1
+      "last_viewed_at": "2026-11-29T10:19:47.995Z",
+      "last_sent_at": "2026-11-29T21:13:45Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_dallas_dfw-hvac",
@@ -2165,11 +2213,11 @@
       ],
       "deployment_id": "06cc148e-2c6e-4227-8b8a-11b0da59d092",
       "deployed_at": "2026-11-26T00:43:46Z",
-      "demo_views": 16,
+      "demo_views": 18,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T13:52:51.309Z",
+      "last_viewed_at": "2026-11-29T12:26:06.596Z",
       "last_sent_at": "2026-11-26T22:12:50Z",
       "last_sent_step": 1,
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
@@ -2219,6 +2267,14 @@
           "to": "info@communitydfw.com",
           "sent_at": "2026-11-26T22:12:48Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your navy-and-red Community Mechanical HVAC demo",
+          "to": "info@communitydfw.com",
+          "sent_at": "2026-11-29T21:13:44Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "0995917e-0d70-48cb-bc31-41132928a47e",
@@ -2228,8 +2284,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-11-28T08:46:58.417Z",
-      "last_sent_at": "2026-11-26T22:12:48Z",
-      "last_sent_step": 1
+      "last_sent_at": "2026-11-29T21:13:44Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_tampa_3h-ac",
@@ -2335,11 +2391,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 77,
+      "demo_views": 85,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T17:50:23.256Z",
+      "last_viewed_at": "2026-11-29T18:07:00.735Z",
       "last_sent_at": "2026-11-27T21:52:41Z",
       "last_sent_step": 1
     },
@@ -2387,6 +2443,14 @@
           "to": "customerservice@acmechanix.com",
           "sent_at": "2026-11-26T22:12:50Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your navy-and-cyan A/C Mechanix HVAC demo",
+          "to": "customerservice@acmechanix.com",
+          "sent_at": "2026-11-29T21:13:40Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "2bca316f-1b74-4c2d-b1af-4f5919566476",
@@ -2396,8 +2460,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-11-28T09:06:18.160Z",
-      "last_sent_at": "2026-11-26T22:12:50Z",
-      "last_sent_step": 1
+      "last_sent_at": "2026-11-29T21:13:40Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_atlanta_bartlett-hvac",
@@ -2443,6 +2507,14 @@
           "to": "service@callbartlett.com",
           "sent_at": "2026-11-26T22:12:46Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your navy-and-red Bartlett Heating & Cooling HVAC demo",
+          "to": "service@callbartlett.com",
+          "sent_at": "2026-11-29T21:13:41Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "269cae09-f758-4665-bccf-692f42802453",
@@ -2452,8 +2524,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-11-28T10:57:28.949Z",
-      "last_sent_at": "2026-11-26T22:12:46Z",
-      "last_sent_step": 1
+      "last_sent_at": "2026-11-29T21:13:41Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_atlanta_climatesmith",
@@ -2499,6 +2571,14 @@
           "to": "contact@climatesmith.com",
           "sent_at": "2026-11-26T22:12:47Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your charcoal-and-crimson ClimateSmith, LLC HVAC demo",
+          "to": "contact@climatesmith.com",
+          "sent_at": "2026-11-29T21:13:43Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "c711f714-1507-46b2-808e-4e966551c82c",
@@ -2508,8 +2588,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-11-28T11:43:32.803Z",
-      "last_sent_at": "2026-11-26T22:12:47Z",
-      "last_sent_step": 1
+      "last_sent_at": "2026-11-29T21:13:43Z",
+      "last_sent_step": 2
     },
     {
       "prospect_id": "hvac_atlanta_all-airs",
@@ -2555,6 +2635,14 @@
           "to": "leads@allairshomeservices.com",
           "sent_at": "2026-11-26T22:12:45Z",
           "date_utc": "2026-11-26"
+        },
+        {
+          "step": 2,
+          "variant": "a",
+          "subject": "Your navy-and-lime-green All Airs Home Services HVAC demo",
+          "to": "leads@allairshomeservices.com",
+          "sent_at": "2026-11-29T21:13:41Z",
+          "date_utc": "2026-11-29"
         }
       ],
       "deployment_id": "153c4811-cfd1-4ff1-8273-6b36b5803a3a",
@@ -2564,8 +2652,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-11-28T12:30:20.333Z",
-      "last_sent_at": "2026-11-26T22:12:45Z",
-      "last_sent_step": 1
+      "last_sent_at": "2026-11-29T21:13:41Z",
+      "last_sent_step": 2
     }
   ],
   "last_updated": "2026-11-25T15:29:04Z"
