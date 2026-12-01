@@ -463,3 +463,77 @@
 [2026-11-29T21:13:48Z] [UPCOMING] Scheduled 2026-12-02 (11 prospects): Allegiance Roofing Services (Step 3), Decker Roofing Company LLC (Step 3), First Light Home Services LLC (Step 3), H.E. Parmer Company (Step 3), JM Melton Roofing (Step 3), Mr. GoodRoof (Step 3), Quality Roofing & Restoration (Step 3), Raleigh Residential Exteriors (Step 3), Rex Construction LLC (Step 3), Townsend Roofing & Construction Services, Inc. (Step 3), Twin Hammers Roofing & Contracting (Step 3)
 [2026-11-29T21:13:48Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=8, eng=0.0%, rep=0.0%)
 [2026-11-29T21:13:48Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=11 | Deferred=0 | Quota=11/15 | NicheAlerts=0
+[2026-12-01T03:42:23Z] [START  ] ================ FORGE LEAD STUDIO AUTOPILOT — LIVE AUTOPILOT ================
+[2026-12-01T03:42:23Z] [AUTH   ] Loaded sender credentials via env:SENDER_CREDENTIALS_JSON.
+[2026-12-01T03:42:23Z] [TELEMETRY] Buddy's Roofing & Repairs, Inc. (roofing_tampa_buddys-roofing): views=8 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Davis Roofing Solutions (roofing_dallas_davis-roofing-solutions): views=8 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Advantage Roofing (roofing_houston_advantage-roofing): views=11 (prev 10), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Atlantic Roofing & Construction (roofing_orlando_atlantic-roofing): views=9 (prev 8), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Decker Roofing Company LLC (roofing_san-antonio_decker-roofing): views=10 (prev 8), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] JM Melton Roofing (roofing_san-antonio_jm-melton-roofing): views=10 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Twin Hammers Roofing & Contracting (roofing_san-antonio_twin-hammers-roofing): views=10 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] First Light Home Services LLC (roofing_jacksonville_first-light-roofing): views=10 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Townsend Roofing & Construction Services, Inc. (roofing_jacksonville_townsend-roofing): views=11 (prev 10), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Allegiance Roofing Services (roofing_jacksonville_allegiance-roofing): views=13 (prev 5), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Raleigh Residential Exteriors (roofing_raleigh_raleigh-residential-exteriors): views=10 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Rex Construction LLC (roofing_raleigh_rex-construction): views=9 (prev 4), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Aceline Roofing (roofing_raleigh_aceline-roofing): views=11 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Quality Roofing & Restoration (roofing_nashville_quality-rrc): views=14 (prev 12), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Mr. GoodRoof (roofing_nashville_mr-goodroof): views=14 (prev 13), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] H.E. Parmer Company (roofing_nashville_he-parmer): views=16 (prev 11), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Service Smith, L.L.C. (hvac_phoenix_service-smith): views=17 (prev 13), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Reliable Air LLC (hvac_phoenix_reliable-air): views=91 (prev 85), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Mark Daniels Air Conditioning & Heating (hvac_phoenix_mark-daniels-ac): views=12 (prev 9), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] DFW HVAC (hvac_dallas_dfw-hvac): views=6 (prev 5), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Reliant Air Conditioning (hvac_dallas_reliant-ac): views=22 (prev 18), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Community Mechanical (hvac_dallas_community-mechanical): views=9 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] 3H AC of Tampa (hvac_tampa_3h-ac): views=11 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] The A/C Guy of Tampa Bay Inc. (hvac_tampa_ac-guy-tampa): views=95 (prev 85), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] A/C Mechanix (hvac_orlando_ac-mechanix): views=18 (prev 12), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] Bartlett Heating & Cooling (hvac_atlanta_bartlett-hvac): views=11 (prev 7), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] ClimateSmith, LLC (hvac_atlanta_climatesmith): views=10 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [TELEMETRY] All Airs Home Services (hvac_atlanta_all-airs): views=11 (prev 6), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-01T03:42:23Z] [CRM    ] Merged KV telemetry updates for 28 prospect(s) into /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json.
+[2026-12-01T03:42:23Z] [TEL-OK ] Worker KV stats pulled: 31 active keys | CRM updated: 28 | Hot demo views: 0
+[2026-12-01T03:42:23Z] [IMAP   ] Connecting to imap.gmail.com:993 as forgeleadstudio@gmail.com (lookback 14d since 17-Nov-2026)...
+[2026-12-01T03:42:38Z] [IMAP   ] Login OK. Found 14 inbox messages since 17-Nov-2026; inspecting 14 recent messages.
+[2026-12-01T03:43:47Z] [IMAP-OK] Scanned 14 messages | New Replies: 0 | Unsubscribes: 0 | Bounces: 0
+[2026-12-01T03:43:47Z] [QUEUE  ] Reference UTC Date: 2026-12-01 | Quota used: 0/15 | Due follow-ups: 18 | Queued Step 1: 0 | Upcoming: 22 | Skipped/Halted: 4
+[2026-12-01T03:43:47Z] [DISPATCH] Executing Step 2 LIVE -> 3H AC of Tampa <3hac@3hcontracting.com>...
+[2026-12-01T03:43:48Z] [SENT   ] hvac_tampa_3h-ac Step 2: [SENT   ] Email Step 2 delivered to 3hac@3hcontracting.com at 2026-12-01T03:43:48Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 1/15
+[2026-12-01T03:43:48Z] [DISPATCH] Executing Step 3 LIVE -> Advantage Roofing <info@advantageroofingtx.com>...
+[2026-12-01T03:43:48Z] [SENT   ] roofing_houston_advantage-roofing Step 3: [SENT   ] Email Step 3 delivered to info@advantageroofingtx.com at 2026-12-01T03:43:48Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 2/15
+[2026-12-01T03:43:48Z] [DISPATCH] Executing Step 3 LIVE -> Atlantic Roofing & Construction <contact@atlanticroofusa.com>...
+[2026-12-01T03:43:49Z] [SENT   ] roofing_orlando_atlantic-roofing Step 3: [SENT   ] Email Step 3 delivered to contact@atlanticroofusa.com at 2026-12-01T03:43:49Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 3/15
+[2026-12-01T03:43:49Z] [DISPATCH] Executing Step 3 LIVE -> Davis Roofing Solutions <drew@davisroofingsolutions.com>...
+[2026-12-01T03:43:50Z] [SENT   ] roofing_dallas_davis-roofing-solutions Step 3: [SENT   ] Email Step 3 delivered to drew@davisroofingsolutions.com at 2026-12-01T03:43:50Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 4/15
+[2026-12-01T03:43:50Z] [DISPATCH] Executing Step 3 LIVE -> HonestRoof.com <info@honestroof.com>...
+[2026-12-01T03:43:50Z] [SENT   ] roofing_dallas_honestroof Step 3: [SENT   ] Email Step 3 delivered to info@honestroof.com at 2026-12-01T03:43:50Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 5/15
+[2026-12-01T03:43:50Z] [DISPATCH] Executing Step 2 LIVE -> The A/C Guy of Tampa Bay Inc. <office@acguyoftampa.com>...
+[2026-12-01T03:43:51Z] [SENT   ] hvac_tampa_ac-guy-tampa Step 2: [SENT   ] Email Step 2 delivered to office@acguyoftampa.com at 2026-12-01T03:43:51Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 6/15
+[2026-12-01T03:43:51Z] [DISPATCH] Executing Step 3 LIVE -> Academy Roofing Inc. <estimates@academyroofinginc.com>...
+[2026-12-01T03:43:52Z] [SENT   ] roofing_denver_academy-roofing Step 3: [SENT   ] Email Step 3 delivered to estimates@academyroofinginc.com at 2026-12-01T03:43:52Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 7/15
+[2026-12-01T03:43:52Z] [DISPATCH] Executing Step 3 LIVE -> Advanced Roofing Solutions <info@advancedroofingsolutionsclt.com>...
+[2026-12-01T03:43:52Z] [SENT   ] roofing_charlotte_advanced-roofing Step 3: [SENT   ] Email Step 3 delivered to info@advancedroofingsolutionsclt.com at 2026-12-01T03:43:52Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 8/15
+[2026-12-01T03:43:52Z] [DISPATCH] Executing Step 3 LIVE -> Allstate Roofing Inc. <info@allstateroofingaz.com>...
+[2026-12-01T03:43:53Z] [SENT   ] roofing_phoenix_allstate-roofing Step 3: [SENT   ] Email Step 3 delivered to info@allstateroofingaz.com at 2026-12-01T03:43:53Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 9/15
+[2026-12-01T03:43:53Z] [DISPATCH] Executing Step 3 LIVE -> Ameristar Roofing & Restoration <info@ameristarpro.com>...
+[2026-12-01T03:43:54Z] [SENT   ] roofing_atlanta_ameristar-roofing Step 3: [SENT   ] Email Step 3 delivered to info@ameristarpro.com at 2026-12-01T03:43:54Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 10/15
+[2026-12-01T03:43:54Z] [DISPATCH] Executing Step 3 LIVE -> Atlanta Roofing & Restoration <brett@atlroofingandrestoration.com>...
+[2026-12-01T03:43:54Z] [SENT   ] roofing_atlanta_atlanta-roofing-restoration Step 3: [SENT   ] Email Step 3 delivered to brett@atlroofingandrestoration.com at 2026-12-01T03:43:54Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 11/15
+[2026-12-01T03:43:54Z] [DISPATCH] Executing Step 3 LIVE -> Evergreen Roofing Solutions <matt@evergreenroofingcharlotte.com>...
+[2026-12-01T03:43:55Z] [SENT   ] roofing_charlotte_evergreen-roofing Step 3: [SENT   ] Email Step 3 delivered to matt@evergreenroofingcharlotte.com at 2026-12-01T03:43:55Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 12/15
+[2026-12-01T03:43:55Z] [DISPATCH] Executing Step 3 LIVE -> Family Roofing <RoofingLady@gmail.com>...
+[2026-12-01T03:43:56Z] [SENT   ] roofing_denver_family-roofing Step 3: [SENT   ] Email Step 3 delivered to RoofingLady@gmail.com at 2026-12-01T03:43:56Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 13/15
+[2026-12-01T03:43:56Z] [DISPATCH] Executing Step 3 LIVE -> Gryphon Roofing & Construction <hello@gogryphon.com>...
+[2026-12-01T03:43:57Z] [SENT   ] roofing_phoenix_gryphon-roofing Step 3: [SENT   ] Email Step 3 delivered to hello@gogryphon.com at 2026-12-01T03:43:57Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 14/15
+[2026-12-01T03:43:57Z] [DISPATCH] Executing Step 3 LIVE -> Horizon Roof Restoration <info@horizonrr.com>...
+[2026-12-01T03:43:57Z] [SENT   ] roofing_charlotte_horizon-roof-restoration Step 3: [SENT   ] Email Step 3 delivered to info@horizonrr.com at 2026-12-01T03:43:57Z and recorded in /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json. | Quota now 15/15
+[2026-12-01T03:43:57Z] [QUOTA  ] Daily cap (15/15, Step 1 reserve=14) reached — deferring Reset Roofing Step 3 to next UTC day.
+[2026-12-01T03:43:57Z] [QUOTA  ] Daily cap (15/15, Step 1 reserve=14) reached — deferring Right Way Roofing Inc. Step 3 to next UTC day.
+[2026-12-01T03:43:57Z] [QUOTA  ] Daily cap (15/15, Step 1 reserve=14) reached — deferring Wilson Brothers Roofing, Inc. Step 3 to next UTC day.
+[2026-12-01T03:43:57Z] [UPCOMING] Scheduled 2026-12-02 (11 prospects): Allegiance Roofing Services (Step 3), Decker Roofing Company LLC (Step 3), First Light Home Services LLC (Step 3), H.E. Parmer Company (Step 3), JM Melton Roofing (Step 3), Mr. GoodRoof (Step 3), Quality Roofing & Restoration (Step 3), Raleigh Residential Exteriors (Step 3), Rex Construction LLC (Step 3), Townsend Roofing & Construction Services, Inc. (Step 3), Twin Hammers Roofing & Contracting (Step 3)
+[2026-12-01T03:43:57Z] [UPCOMING] Scheduled 2026-12-03 (8 prospects): A/C Mechanix (Step 3), All Airs Home Services (Step 3), Bartlett Heating & Cooling (Step 3), ClimateSmith, LLC (Step 3), Community Mechanical (Step 3), Mark Daniels Air Conditioning & Heating (Step 3), Reliable Air LLC (Step 3), Service Smith, L.L.C. (Step 3)
+[2026-12-01T03:43:57Z] [UPCOMING] Scheduled 2026-12-04 (3 prospects): Buddy's Roofing & Repairs, Inc. (Step 4), DRS Roofing (Step 4), Roof Royale (Step 4)
+[2026-12-01T03:43:57Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
+[2026-12-01T03:43:57Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=15 | Deferred=3 | Quota=15/15 | NicheAlerts=0

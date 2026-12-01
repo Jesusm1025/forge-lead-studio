@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "agent": "00-niche-evaluator",
-  "evaluated_at": "2026-11-29T21:14:05Z",
+  "evaluated_at": "2026-12-01T03:43:57Z",
   "thresholds": {
     "scale_min_step2_delivered": 10,
     "scale_min_demo_engagement_rate": 0.08,
@@ -53,7 +53,7 @@
         "queued_step_1": 0,
         "step2_plus_delivered": 30,
         "engaged_demos": 1,
-        "total_demo_views": 163,
+        "total_demo_views": 209,
         "total_leads_captured": 0,
         "human_replies": 0,
         "bounces": 2,
@@ -143,9 +143,9 @@
         "total_prospects": 12,
         "active_sent": 10,
         "queued_step_1": 0,
-        "step2_plus_delivered": 8,
+        "step2_plus_delivered": 10,
         "engaged_demos": 0,
-        "total_demo_views": 258,
+        "total_demo_views": 313,
         "total_leads_captured": 0,
         "human_replies": 0,
         "bounces": 2,
@@ -160,10 +160,10 @@
       "recommendation": {
         "en": {
           "verdict_label": "TESTING — Gathering Signal",
-          "headline": "Hold Expansion (8/15 Step 2 Demos) & Optimize Copy/Calculator",
-          "summary": "Gathering statistically meaningful signal: 8/15 Step 2+ live demos delivered (0 interactive demos = 0.0%, 0 replies = 0.0%). Hold new wave expansion until 7 more Step 2 deliveries land.",
+          "headline": "Hold Expansion (10/15 Step 2 Demos) & Optimize Copy/Calculator",
+          "summary": "Gathering statistically meaningful signal: 10/15 Step 2+ live demos delivered (0 interactive demos = 0.0%, 0 replies = 0.0%). Hold new wave expansion until 5 more Step 2 deliveries land.",
           "next_moves": [
-            "Hold new scouting waves until Step 2+ deliveries reach 15 (2 away from SCALE gate at 10+).",
+            "Hold new scouting waves until Step 2+ deliveries reach 15 (0 away from SCALE gate at 10+).",
             "A/B test Step 2 subject lines referencing concrete metro ballpark pricing to lift demo click-through.",
             "Watch Cloudflare KV for Step 2–4 interactions; call any prospect hitting max_step >= 2 within 15 minutes.",
             "Pre-stage next target metros once validated: Houston, TX, Austin, TX, San Antonio, TX."
@@ -187,10 +187,10 @@
         },
         "es": {
           "verdict_label": "EN PRUEBA — Recopilando Señal",
-          "headline": "Pausar Expansión (8/15 Demos Paso 2) y Afinar Copy/Calculadora",
-          "summary": "Recopilando señal estadística: 8/15 demos Paso 2+ entregados (0 demos interactivos = 0.0%, 0 respuestas = 0.0%). Espera 7 entregas Paso 2 adicionales antes de abrir una nueva ola.",
+          "headline": "Pausar Expansión (10/15 Demos Paso 2) y Afinar Copy/Calculadora",
+          "summary": "Recopilando señal estadística: 10/15 demos Paso 2+ entregados (0 demos interactivos = 0.0%, 0 respuestas = 0.0%). Espera 5 entregas Paso 2 adicionales antes de abrir una nueva ola.",
           "next_moves": [
-            "Esperar a alcanzar 15 entregas Paso 2+ antes de abrir otra ola (faltan 2 para evaluar ESCALAR en 10+).",
+            "Esperar a alcanzar 15 entregas Paso 2+ antes de abrir otra ola (faltan 0 para evaluar ESCALAR en 10+).",
             "Probar variantes de asunto en Paso 2 mencionando el rango local estimado para elevar clics al demo.",
             "Monitorear Cloudflare KV para interacciones en Pasos 2–4 y llamar en menos de 15 min a prospectos activos.",
             "Mercados pre-seleccionados al validar señal: Houston, TX, Austin, TX, San Antonio, TX."
