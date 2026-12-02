@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-01T03:43:57Z",
+  "updated_at": "2026-12-02T11:42:19Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -117,12 +117,12 @@
       "last_sent_at": "2026-11-29T21:13:47Z",
       "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 8,
+      "demo_views": 10,
       "max_step_reached": 1,
       "vertical": "roofing",
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T08:30:27.684Z"
+      "last_viewed_at": "2026-12-02T06:29:34.253Z"
     },
     {
       "prospect_id": "roofing_tampa_buddys-roofing",
@@ -255,11 +255,11 @@
       "last_sent_at": "2026-12-01T03:43:50Z",
       "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 9,
+      "demo_views": 11,
       "max_step_reached": 3,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-28T07:44:02.559Z",
+      "last_viewed_at": "2026-12-02T07:23:37.969Z",
       "vertical": "roofing",
       "last_view_alerted_views": 7,
       "last_alerted_step": 3,
@@ -392,11 +392,11 @@
       "last_sent_at": "2026-12-01T03:43:48Z",
       "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 11,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T02:37:54.858Z",
+      "last_viewed_at": "2026-12-02T06:42:27.150Z",
       "vertical": "roofing"
     },
     {
@@ -460,11 +460,11 @@
       "last_sent_at": "2026-11-29T21:13:45Z",
       "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 18,
+      "demo_views": 19,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-29T07:53:43.514Z",
+      "last_viewed_at": "2026-12-01T05:16:35.794Z",
       "last_view_alerted_views": 1,
       "current_step": 2,
       "step_2_sent_at": "2026-11-25T23:25:00Z",
@@ -530,11 +530,11 @@
       "last_sent_at": "2026-12-01T03:43:49Z",
       "last_sent_step": 3,
       "telemetry_enabled": true,
-      "demo_views": 9,
+      "demo_views": 11,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T08:05:51.979Z",
+      "last_viewed_at": "2026-12-02T06:48:51.285Z",
       "vertical": "roofing"
     },
     {
@@ -653,10 +653,18 @@
           "to": "info@azroof.com",
           "sent_at": "2026-11-27T21:52:37Z",
           "date_utc": "2026-11-27"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on azroof.com",
+          "to": "info@azroof.com",
+          "sent_at": "2026-12-02T11:42:12Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-27T21:52:37Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:12Z",
+      "last_sent_step": 3,
       "vertical": "roofing"
     },
     {
@@ -775,10 +783,18 @@
           "to": "info@resetroofing.com",
           "sent_at": "2026-11-27T21:52:36Z",
           "date_utc": "2026-11-27"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on resetroofing.com",
+          "to": "info@resetroofing.com",
+          "sent_at": "2026-12-02T11:42:11Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-27T21:52:36Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:11Z",
+      "last_sent_step": 3,
       "vertical": "roofing"
     },
     {
@@ -1222,10 +1238,18 @@
           "to": "doug@wilsonbrothersroofing.com",
           "sent_at": "2026-11-27T21:52:39Z",
           "date_utc": "2026-11-27"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on wilsonbrothersroofing.com",
+          "to": "doug@wilsonbrothersroofing.com",
+          "sent_at": "2026-12-02T11:42:12Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-27T21:52:39Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:12Z",
+      "last_sent_step": 3,
       "vertical": "roofing"
     },
     {
@@ -1343,10 +1367,18 @@
           "to": "info@decker-roofing.com",
           "sent_at": "2026-11-28T20:49:48Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on decker-roofing.com",
+          "to": "info@decker-roofing.com",
+          "sent_at": "2026-12-02T11:42:14Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:48Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:14Z",
+      "last_sent_step": 3,
       "demo_views": 10,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1404,15 +1436,23 @@
           "to": "mason@jmmelton.com",
           "sent_at": "2026-11-28T20:49:51Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on jmmeltonroofing.com",
+          "to": "mason@jmmelton.com",
+          "sent_at": "2026-12-02T11:42:16Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:51Z",
-      "last_sent_step": 2,
-      "demo_views": 10,
+      "last_sent_at": "2026-12-02T11:42:16Z",
+      "last_sent_step": 3,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T18:48:15.441Z",
+      "last_viewed_at": "2026-12-02T03:36:48.445Z",
       "vertical": "roofing"
     },
     {
@@ -1465,15 +1505,23 @@
           "to": "roof@twinhammersroofing.com",
           "sent_at": "2026-11-28T20:49:56Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on twinhammersroofing.com",
+          "to": "roof@twinhammersroofing.com",
+          "sent_at": "2026-12-02T11:42:19Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:56Z",
-      "last_sent_step": 2,
-      "demo_views": 10,
+      "last_sent_at": "2026-12-02T11:42:19Z",
+      "last_sent_step": 3,
+      "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:21:31.951Z",
+      "last_viewed_at": "2026-12-02T08:31:23.476Z",
       "vertical": "roofing"
     },
     {
@@ -1526,15 +1574,23 @@
           "to": "roofing@firstlighthomeservices.com",
           "sent_at": "2026-11-28T20:49:49Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on firstlightroofingservices.com",
+          "to": "roofing@firstlighthomeservices.com",
+          "sent_at": "2026-12-02T11:42:14Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:49Z",
-      "last_sent_step": 2,
-      "demo_views": 10,
+      "last_sent_at": "2026-12-02T11:42:14Z",
+      "last_sent_step": 3,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T18:14:47.302Z",
+      "last_viewed_at": "2026-12-02T07:12:43.400Z",
       "vertical": "roofing"
     },
     {
@@ -1587,10 +1643,18 @@
           "to": "info@townsendroofing.com",
           "sent_at": "2026-11-28T20:49:55Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on townsendroofing.com",
+          "to": "info@townsendroofing.com",
+          "sent_at": "2026-12-02T11:42:19Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:55Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:19Z",
+      "last_sent_step": 3,
       "demo_views": 11,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1648,15 +1712,23 @@
           "to": "allegianceroofservices@gmail.com",
           "sent_at": "2026-11-28T20:49:47Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on allegianceroofjax.com",
+          "to": "allegianceroofservices@gmail.com",
+          "sent_at": "2026-12-02T11:42:13Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:47Z",
-      "last_sent_step": 2,
-      "demo_views": 13,
+      "last_sent_at": "2026-12-02T11:42:13Z",
+      "last_sent_step": 3,
+      "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-01T02:07:44.297Z",
+      "last_viewed_at": "2026-12-02T06:45:08.553Z",
       "vertical": "roofing"
     },
     {
@@ -1709,15 +1781,23 @@
           "to": "info@raleighresidentialexteriors.com",
           "sent_at": "2026-11-28T20:49:54Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on raleighresidentialexteriors.com",
+          "to": "info@raleighresidentialexteriors.com",
+          "sent_at": "2026-12-02T11:42:17Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:54Z",
-      "last_sent_step": 2,
-      "demo_views": 10,
+      "last_sent_at": "2026-12-02T11:42:17Z",
+      "last_sent_step": 3,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:18:37.753Z",
+      "last_viewed_at": "2026-12-02T08:07:41.875Z",
       "vertical": "roofing"
     },
     {
@@ -1770,15 +1850,23 @@
           "to": "Nick@rexconstructionllc.com",
           "sent_at": "2026-11-28T20:49:54Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on rexconstructionllc.com",
+          "to": "Nick@rexconstructionllc.com",
+          "sent_at": "2026-12-02T11:42:18Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:54Z",
-      "last_sent_step": 2,
-      "demo_views": 9,
+      "last_sent_at": "2026-12-02T11:42:18Z",
+      "last_sent_step": 3,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:19:00.234Z",
+      "last_viewed_at": "2026-12-02T08:09:08.184Z",
       "vertical": "roofing"
     },
     {
@@ -1827,11 +1915,11 @@
       ],
       "last_sent_at": "2026-11-25T23:20:35Z",
       "last_sent_step": 1,
-      "demo_views": 11,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:19:21.759Z",
+      "last_viewed_at": "2026-12-02T06:41:56.354Z",
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
       "bounce_checked_at": "2026-11-25T23:59:00Z",
       "vertical": "roofing"
@@ -1886,15 +1974,23 @@
           "to": "sales@qualityrrc.com",
           "sent_at": "2026-11-28T20:49:53Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on qualityrrc.com",
+          "to": "sales@qualityrrc.com",
+          "sent_at": "2026-12-02T11:42:17Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:53Z",
-      "last_sent_step": 2,
-      "demo_views": 14,
+      "last_sent_at": "2026-12-02T11:42:17Z",
+      "last_sent_step": 3,
+      "demo_views": 16,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-01T02:08:01.627Z",
+      "last_viewed_at": "2026-12-01T09:02:35.807Z",
       "vertical": "roofing"
     },
     {
@@ -1947,10 +2043,18 @@
           "to": "contactus@mrgoodroof.com",
           "sent_at": "2026-11-28T20:49:52Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on mrgoodroof.com",
+          "to": "contactus@mrgoodroof.com",
+          "sent_at": "2026-12-02T11:42:16Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:52Z",
-      "last_sent_step": 2,
+      "last_sent_at": "2026-12-02T11:42:16Z",
+      "last_sent_step": 3,
       "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -2008,15 +2112,23 @@
           "to": "roofing@heparmer.com",
           "sent_at": "2026-11-28T20:49:50Z",
           "date_utc": "2026-11-28"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "5-min install + quick site note on heparmer.com",
+          "to": "roofing@heparmer.com",
+          "sent_at": "2026-12-02T11:42:15Z",
+          "date_utc": "2026-12-02"
         }
       ],
-      "last_sent_at": "2026-11-28T20:49:50Z",
-      "last_sent_step": 2,
-      "demo_views": 16,
+      "last_sent_at": "2026-12-02T11:42:15Z",
+      "last_sent_step": 3,
+      "demo_views": 17,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T09:20:09.654Z",
+      "last_viewed_at": "2026-12-01T20:38:32.525Z",
       "vertical": "roofing"
     },
     {
@@ -2075,11 +2187,11 @@
       ],
       "deployment_id": "c1408d74-54bd-4ba0-8838-3ecf17a3e749",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 17,
+      "demo_views": 19,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T18:30:11.964Z",
+      "last_viewed_at": "2026-12-01T07:18:50.988Z",
       "last_sent_at": "2026-11-29T21:13:48Z",
       "last_sent_step": 2
     },
@@ -2139,11 +2251,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 91,
+      "demo_views": 97,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T18:25:58.719Z",
+      "last_viewed_at": "2026-12-02T10:56:30.297Z",
       "last_sent_at": "2026-11-29T21:13:46Z",
       "last_sent_step": 2
     },
@@ -2203,11 +2315,11 @@
       ],
       "deployment_id": "5e012aec-33da-4cd4-905c-d7f37d7e6996",
       "deployed_at": "2026-11-26T00:43:45Z",
-      "demo_views": 12,
+      "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T13:02:36.571Z",
+      "last_viewed_at": "2026-12-02T10:28:37.561Z",
       "last_sent_at": "2026-11-29T21:13:45Z",
       "last_sent_step": 2
     },
@@ -2317,11 +2429,11 @@
       ],
       "deployment_id": "06cc148e-2c6e-4227-8b8a-11b0da59d092",
       "deployed_at": "2026-11-26T00:43:46Z",
-      "demo_views": 22,
+      "demo_views": 24,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:46:40.966Z",
+      "last_viewed_at": "2026-12-02T09:47:46.157Z",
       "last_sent_at": "2026-11-26T22:12:50Z",
       "last_sent_step": 1,
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
@@ -2383,11 +2495,11 @@
       ],
       "deployment_id": "0995917e-0d70-48cb-bc31-41132928a47e",
       "deployed_at": "2026-11-26T00:43:47Z",
-      "demo_views": 9,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T11:17:13.939Z",
+      "last_viewed_at": "2026-12-02T11:40:08.263Z",
       "last_sent_at": "2026-11-29T21:13:44Z",
       "last_sent_step": 2
     },
@@ -2511,11 +2623,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 95,
+      "demo_views": 98,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-01T02:04:56.641Z",
+      "last_viewed_at": "2026-12-02T10:29:45.019Z",
       "last_sent_at": "2026-12-01T03:43:51Z",
       "last_sent_step": 2
     },
@@ -2639,11 +2751,11 @@
       ],
       "deployment_id": "269cae09-f758-4665-bccf-692f42802453",
       "deployed_at": "2026-11-26T00:43:59Z",
-      "demo_views": 11,
+      "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T10:23:55.925Z",
+      "last_viewed_at": "2026-12-02T06:50:38.243Z",
       "last_sent_at": "2026-11-29T21:13:41Z",
       "last_sent_step": 2
     },
