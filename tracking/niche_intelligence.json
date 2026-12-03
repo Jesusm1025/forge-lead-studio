@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "agent": "00-niche-evaluator",
-  "evaluated_at": "2026-12-02T11:42:35Z",
+  "evaluated_at": "2026-12-03T15:45:42Z",
   "thresholds": {
     "scale_min_step2_delivered": 10,
     "scale_min_demo_engagement_rate": 0.08,
@@ -53,7 +53,7 @@
         "queued_step_1": 0,
         "step2_plus_delivered": 30,
         "engaged_demos": 1,
-        "total_demo_views": 237,
+        "total_demo_views": 243,
         "total_leads_captured": 0,
         "human_replies": 0,
         "bounces": 2,
@@ -145,7 +145,7 @@
         "queued_step_1": 0,
         "step2_plus_delivered": 10,
         "engaged_demos": 0,
-        "total_demo_views": 337,
+        "total_demo_views": 344,
         "total_leads_captured": 0,
         "human_replies": 0,
         "bounces": 2,
