@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-03T15:45:42Z",
+  "updated_at": "2026-12-04T21:26:24Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -112,10 +112,18 @@
           "to": "office@roofroyale.com",
           "sent_at": "2026-11-29T21:13:47Z",
           "date_utc": "2026-11-29"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Roof Royale preview live?",
+          "to": "office@roofroyale.com",
+          "sent_at": "2026-12-04T21:26:24Z",
+          "date_utc": "2026-12-04"
         }
       ],
-      "last_sent_at": "2026-11-29T21:13:47Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-04T21:26:24Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 10,
       "max_step_reached": 1,
@@ -183,10 +191,18 @@
           "to": "info@buddysroofing.com",
           "sent_at": "2026-11-29T21:13:42Z",
           "date_utc": "2026-11-29"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Buddy's Roofing preview live?",
+          "to": "info@buddysroofing.com",
+          "sent_at": "2026-12-04T21:26:22Z",
+          "date_utc": "2026-12-04"
         }
       ],
-      "last_sent_at": "2026-11-29T21:13:42Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-04T21:26:22Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 8,
       "max_step_reached": 1,
@@ -455,10 +471,18 @@
           "to": "info@drs-roofing.com",
           "sent_at": "2026-11-29T21:13:45Z",
           "date_utc": "2026-11-29"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep DRS Roofing preview live?",
+          "to": "info@drs-roofing.com",
+          "sent_at": "2026-12-04T21:26:23Z",
+          "date_utc": "2026-12-04"
         }
       ],
-      "last_sent_at": "2026-11-29T21:13:45Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-04T21:26:23Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 21,
       "max_step_reached": 1,
@@ -2267,11 +2291,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 100,
+      "demo_views": 102,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-03T10:30:07.366Z",
+      "last_viewed_at": "2026-12-04T10:37:01.274Z",
       "last_sent_at": "2026-12-03T15:45:41Z",
       "last_sent_step": 3
     },
@@ -2655,11 +2679,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 99,
+      "demo_views": 100,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-03T10:30:05.653Z",
+      "last_viewed_at": "2026-12-04T10:36:39.430Z",
       "last_sent_at": "2026-12-01T03:43:51Z",
       "last_sent_step": 2
     },
