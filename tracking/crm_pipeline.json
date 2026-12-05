@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-04T21:26:24Z",
+  "updated_at": "2026-12-05T21:13:33Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -1679,11 +1679,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:19Z",
       "last_sent_step": 3,
-      "demo_views": 11,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T18:42:43.758Z",
+      "last_viewed_at": "2026-12-05T09:01:15.900Z",
       "vertical": "roofing"
     },
     {
@@ -2010,11 +2010,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:17Z",
       "last_sent_step": 3,
-      "demo_views": 16,
+      "demo_views": 18,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-01T09:02:35.807Z",
+      "last_viewed_at": "2026-12-05T08:23:57.974Z",
       "vertical": "roofing"
     },
     {
@@ -2148,11 +2148,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:15Z",
       "last_sent_step": 3,
-      "demo_views": 18,
+      "demo_views": 20,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-03T04:18:11.400Z",
+      "last_viewed_at": "2026-12-05T07:17:24.818Z",
       "vertical": "roofing"
     },
     {
@@ -2291,11 +2291,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 102,
+      "demo_views": 104,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-04T10:37:01.274Z",
+      "last_viewed_at": "2026-12-05T10:43:31.097Z",
       "last_sent_at": "2026-12-03T15:45:41Z",
       "last_sent_step": 3
     },
@@ -2611,6 +2611,14 @@
           "to": "3hac@3hcontracting.com",
           "sent_at": "2026-12-01T03:43:48Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "Capturing after-hours Tampa AC replacements",
+          "to": "3hac@3hcontracting.com",
+          "sent_at": "2026-12-05T21:13:32Z",
+          "date_utc": "2026-12-05"
         }
       ],
       "deployment_id": "f7002e18-fb1c-4729-a137-9548e04ed616",
@@ -2620,8 +2628,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-12-01T02:02:12.678Z",
-      "last_sent_at": "2026-12-01T03:43:48Z",
-      "last_sent_step": 2
+      "last_sent_at": "2026-12-05T21:13:32Z",
+      "last_sent_step": 3
     },
     {
       "prospect_id": "hvac_tampa_ac-guy-tampa",
@@ -2675,17 +2683,25 @@
           "to": "office@acguyoftampa.com",
           "sent_at": "2026-12-01T03:43:51Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 3,
+          "variant": "a",
+          "subject": "Capturing after-hours Tampa AC replacements",
+          "to": "office@acguyoftampa.com",
+          "sent_at": "2026-12-05T21:13:33Z",
+          "date_utc": "2026-12-05"
         }
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 100,
+      "demo_views": 102,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-04T10:36:39.430Z",
-      "last_sent_at": "2026-12-01T03:43:51Z",
-      "last_sent_step": 2
+      "last_viewed_at": "2026-12-05T10:43:29.703Z",
+      "last_sent_at": "2026-12-05T21:13:33Z",
+      "last_sent_step": 3
     },
     {
       "prospect_id": "hvac_orlando_ac-mechanix",
