@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-05T21:13:33Z",
+  "updated_at": "2026-12-06T21:10:10Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -204,11 +204,11 @@
       "last_sent_at": "2026-12-04T21:26:22Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 8,
+      "demo_views": 10,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T14:49:33.021Z",
+      "last_viewed_at": "2026-12-06T20:18:23.518Z",
       "vertical": "roofing"
     },
     {
@@ -266,10 +266,18 @@
           "to": "info@honestroof.com",
           "sent_at": "2026-12-01T03:43:50Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep HonestRoof.com preview live?",
+          "to": "info@honestroof.com",
+          "sent_at": "2026-12-06T21:10:09Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:50Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:09Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 11,
       "max_step_reached": 3,
@@ -336,10 +344,18 @@
           "to": "drew@davisroofingsolutions.com",
           "sent_at": "2026-12-01T03:43:50Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Davis Roofing Solutions preview live?",
+          "to": "drew@davisroofingsolutions.com",
+          "sent_at": "2026-12-06T21:10:06Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:50Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:06Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 10,
       "max_step_reached": 1,
@@ -403,10 +419,18 @@
           "to": "info@advantageroofingtx.com",
           "sent_at": "2026-12-01T03:43:48Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Advantage Roofing preview live?",
+          "to": "info@advantageroofingtx.com",
+          "sent_at": "2026-12-06T21:10:02Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:48Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:02Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 12,
       "max_step_reached": 1,
@@ -549,10 +573,18 @@
           "to": "contact@atlanticroofusa.com",
           "sent_at": "2026-12-01T03:43:49Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Atlantic Roofing preview live?",
+          "to": "contact@atlanticroofusa.com",
+          "sent_at": "2026-12-06T21:10:05Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:49Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:05Z",
+      "last_sent_step": 4,
       "telemetry_enabled": true,
       "demo_views": 11,
       "max_step_reached": 1,
@@ -620,10 +652,18 @@
           "to": "info@allstateroofingaz.com",
           "sent_at": "2026-12-01T03:43:53Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Allstate Roofing Inc. preview live?",
+          "to": "info@allstateroofingaz.com",
+          "sent_at": "2026-12-06T21:10:03Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:53Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:03Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -750,10 +790,18 @@
           "to": "hello@gogryphon.com",
           "sent_at": "2026-12-01T03:43:57Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Gryphon Roofing & Construction preview live?",
+          "to": "hello@gogryphon.com",
+          "sent_at": "2026-12-06T21:10:08Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:57Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:08Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -880,10 +928,18 @@
           "to": "brett@atlroofingandrestoration.com",
           "sent_at": "2026-12-01T03:43:54Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Atlanta Roofing & Restoration preview live?",
+          "to": "brett@atlroofingandrestoration.com",
+          "sent_at": "2026-12-06T21:10:04Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:54Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:04Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -945,10 +1001,18 @@
           "to": "info@ameristarpro.com",
           "sent_at": "2026-12-01T03:43:54Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Ameristar Roofing & Restoration preview live?",
+          "to": "info@ameristarpro.com",
+          "sent_at": "2026-12-06T21:10:04Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:54Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:04Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1010,10 +1074,18 @@
           "to": "matt@evergreenroofingcharlotte.com",
           "sent_at": "2026-12-01T03:43:55Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Evergreen Roofing Solutions preview live?",
+          "to": "matt@evergreenroofingcharlotte.com",
+          "sent_at": "2026-12-06T21:10:07Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:55Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:07Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1075,10 +1147,18 @@
           "to": "info@advancedroofingsolutionsclt.com",
           "sent_at": "2026-12-01T03:43:52Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Advanced Roofing Solutions preview live?",
+          "to": "info@advancedroofingsolutionsclt.com",
+          "sent_at": "2026-12-06T21:10:02Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:52Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:02Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1140,10 +1220,18 @@
           "to": "info@horizonrr.com",
           "sent_at": "2026-12-01T03:43:57Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Horizon Roof Restoration preview live?",
+          "to": "info@horizonrr.com",
+          "sent_at": "2026-12-06T21:10:10Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:57Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:10Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1205,10 +1293,18 @@
           "to": "estimates@academyroofinginc.com",
           "sent_at": "2026-12-01T03:43:52Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Academy Roofing Inc. preview live?",
+          "to": "estimates@academyroofinginc.com",
+          "sent_at": "2026-12-06T21:10:01Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:52Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:01Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1335,10 +1431,18 @@
           "to": "RoofingLady@gmail.com",
           "sent_at": "2026-12-01T03:43:56Z",
           "date_utc": "2026-12-01"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Family Roofing preview live?",
+          "to": "RoofingLady@gmail.com",
+          "sent_at": "2026-12-06T21:10:07Z",
+          "date_utc": "2026-12-06"
         }
       ],
-      "last_sent_at": "2026-12-01T03:43:56Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-06T21:10:07Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1541,11 +1645,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:19Z",
       "last_sent_step": 3,
-      "demo_views": 14,
+      "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T08:31:23.476Z",
+      "last_viewed_at": "2026-12-06T06:30:38.282Z",
       "vertical": "roofing"
     },
     {
@@ -1610,11 +1714,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:14Z",
       "last_sent_step": 3,
-      "demo_views": 12,
+      "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T07:12:43.400Z",
+      "last_viewed_at": "2026-12-06T07:10:24.754Z",
       "vertical": "roofing"
     },
     {
@@ -1748,11 +1852,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:13Z",
       "last_sent_step": 3,
-      "demo_views": 15,
+      "demo_views": 17,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T06:45:08.553Z",
+      "last_viewed_at": "2026-12-06T06:37:59.136Z",
       "vertical": "roofing"
     },
     {
@@ -1817,11 +1921,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:17Z",
       "last_sent_step": 3,
-      "demo_views": 12,
+      "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T08:07:41.875Z",
+      "last_viewed_at": "2026-12-06T08:11:30.747Z",
       "vertical": "roofing"
     },
     {
@@ -1886,11 +1990,11 @@
       ],
       "last_sent_at": "2026-12-02T11:42:18Z",
       "last_sent_step": 3,
-      "demo_views": 12,
+      "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T08:09:08.184Z",
+      "last_viewed_at": "2026-12-06T08:12:04.290Z",
       "vertical": "roofing"
     },
     {
@@ -1939,11 +2043,11 @@
       ],
       "last_sent_at": "2026-11-25T23:20:35Z",
       "last_sent_step": 1,
-      "demo_views": 12,
+      "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T06:41:56.354Z",
+      "last_viewed_at": "2026-12-06T06:35:19.863Z",
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
       "bounce_checked_at": "2026-11-25T23:59:00Z",
       "vertical": "roofing"
@@ -2219,11 +2323,11 @@
       ],
       "deployment_id": "c1408d74-54bd-4ba0-8838-3ecf17a3e749",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 21,
+      "demo_views": 23,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T13:45:19.887Z",
+      "last_viewed_at": "2026-12-06T08:16:42.679Z",
       "last_sent_at": "2026-12-03T15:45:42Z",
       "last_sent_step": 3
     },
@@ -2291,11 +2395,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 104,
+      "demo_views": 106,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-05T10:43:31.097Z",
+      "last_viewed_at": "2026-12-06T10:49:41.800Z",
       "last_sent_at": "2026-12-03T15:45:41Z",
       "last_sent_step": 3
     },
@@ -2419,11 +2523,11 @@
       ],
       "deployment_id": "db3a935e-7d52-4855-b221-703a878cee45",
       "deployed_at": "2026-11-26T00:43:46Z",
-      "demo_views": 6,
+      "demo_views": 8,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-11-30T08:27:35.941Z",
+      "last_viewed_at": "2026-12-06T09:06:17.211Z",
       "last_sent_at": "2026-11-26T22:12:49Z",
       "last_sent_step": 1,
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
@@ -2695,11 +2799,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 102,
+      "demo_views": 104,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-05T10:43:29.703Z",
+      "last_viewed_at": "2026-12-06T10:48:43.849Z",
       "last_sent_at": "2026-12-05T21:13:33Z",
       "last_sent_step": 3
     },
@@ -2839,11 +2943,11 @@
       ],
       "deployment_id": "269cae09-f758-4665-bccf-692f42802453",
       "deployed_at": "2026-11-26T00:43:59Z",
-      "demo_views": 15,
+      "demo_views": 16,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T06:50:38.243Z",
+      "last_viewed_at": "2026-12-06T06:43:26.043Z",
       "last_sent_at": "2026-12-03T15:45:38Z",
       "last_sent_step": 3
     },
