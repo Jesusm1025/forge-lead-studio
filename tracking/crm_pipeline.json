@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-06T21:10:10Z",
+  "updated_at": "2026-12-08T02:52:39Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -204,11 +204,11 @@
       "last_sent_at": "2026-12-04T21:26:22Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 10,
+      "demo_views": 12,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T20:18:23.518Z",
+      "last_viewed_at": "2026-12-06T21:31:06.373Z",
       "vertical": "roofing"
     },
     {
@@ -586,11 +586,11 @@
       "last_sent_at": "2026-12-06T21:10:05Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 11,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T06:48:51.285Z",
+      "last_viewed_at": "2026-12-06T22:17:56.712Z",
       "vertical": "roofing"
     },
     {
@@ -725,10 +725,18 @@
           "to": "info@azroof.com",
           "sent_at": "2026-12-02T11:42:12Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Right Way Roofing Inc. preview live?",
+          "to": "info@azroof.com",
+          "sent_at": "2026-12-08T02:52:35Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:12Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:35Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -863,10 +871,18 @@
           "to": "info@resetroofing.com",
           "sent_at": "2026-12-02T11:42:11Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Reset Roofing preview live?",
+          "to": "info@resetroofing.com",
+          "sent_at": "2026-12-08T02:52:34Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:11Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:34Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1366,10 +1382,18 @@
           "to": "doug@wilsonbrothersroofing.com",
           "sent_at": "2026-12-02T11:42:12Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Wilson Brothers Roofing, Inc. preview live?",
+          "to": "doug@wilsonbrothersroofing.com",
+          "sent_at": "2026-12-08T02:52:38Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:12Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:38Z",
+      "last_sent_step": 4,
       "vertical": "roofing"
     },
     {
@@ -1503,10 +1527,18 @@
           "to": "info@decker-roofing.com",
           "sent_at": "2026-12-02T11:42:14Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Decker Roofing Company LLC preview live?",
+          "to": "info@decker-roofing.com",
+          "sent_at": "2026-12-08T02:52:28Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:14Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:28Z",
+      "last_sent_step": 4,
       "demo_views": 10,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1572,10 +1604,18 @@
           "to": "mason@jmmelton.com",
           "sent_at": "2026-12-02T11:42:16Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep JM Melton Roofing preview live?",
+          "to": "mason@jmmelton.com",
+          "sent_at": "2026-12-08T02:52:30Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:16Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:30Z",
+      "last_sent_step": 4,
       "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1641,10 +1681,18 @@
           "to": "roof@twinhammersroofing.com",
           "sent_at": "2026-12-02T11:42:19Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Twin Hammers Roofing & Contracting preview live?",
+          "to": "roof@twinhammersroofing.com",
+          "sent_at": "2026-12-08T02:52:37Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:19Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:37Z",
+      "last_sent_step": 4,
       "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1710,10 +1758,18 @@
           "to": "roofing@firstlighthomeservices.com",
           "sent_at": "2026-12-02T11:42:14Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep First Light Home Services LLC preview live?",
+          "to": "roofing@firstlighthomeservices.com",
+          "sent_at": "2026-12-08T02:52:28Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:14Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:28Z",
+      "last_sent_step": 4,
       "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1779,10 +1835,18 @@
           "to": "info@townsendroofing.com",
           "sent_at": "2026-12-02T11:42:19Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Townsend Roofing & Construction Services, Inc. preview live?",
+          "to": "info@townsendroofing.com",
+          "sent_at": "2026-12-08T02:52:36Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:19Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:36Z",
+      "last_sent_step": 4,
       "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1848,10 +1912,18 @@
           "to": "allegianceroofservices@gmail.com",
           "sent_at": "2026-12-02T11:42:13Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Allegiance Roofing Services preview live?",
+          "to": "allegianceroofservices@gmail.com",
+          "sent_at": "2026-12-08T02:52:27Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:13Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:27Z",
+      "last_sent_step": 4,
       "demo_views": 17,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1917,10 +1989,18 @@
           "to": "info@raleighresidentialexteriors.com",
           "sent_at": "2026-12-02T11:42:17Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Raleigh Residential Exteriors preview live?",
+          "to": "info@raleighresidentialexteriors.com",
+          "sent_at": "2026-12-08T02:52:33Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:17Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:33Z",
+      "last_sent_step": 4,
       "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -1986,10 +2066,18 @@
           "to": "Nick@rexconstructionllc.com",
           "sent_at": "2026-12-02T11:42:18Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Rex Construction LLC preview live?",
+          "to": "Nick@rexconstructionllc.com",
+          "sent_at": "2026-12-08T02:52:35Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:18Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:35Z",
+      "last_sent_step": 4,
       "demo_views": 14,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -2110,10 +2198,18 @@
           "to": "sales@qualityrrc.com",
           "sent_at": "2026-12-02T11:42:17Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Quality Roofing & Restoration preview live?",
+          "to": "sales@qualityrrc.com",
+          "sent_at": "2026-12-08T02:52:32Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:17Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:32Z",
+      "last_sent_step": 4,
       "demo_views": 18,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -2179,15 +2275,23 @@
           "to": "contactus@mrgoodroof.com",
           "sent_at": "2026-12-02T11:42:16Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep Mr. GoodRoof preview live?",
+          "to": "contactus@mrgoodroof.com",
+          "sent_at": "2026-12-08T02:52:31Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:16Z",
-      "last_sent_step": 3,
-      "demo_views": 15,
+      "last_sent_at": "2026-12-08T02:52:31Z",
+      "last_sent_step": 4,
+      "demo_views": 16,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T22:11:11.463Z",
+      "last_viewed_at": "2026-12-06T23:22:45.869Z",
       "vertical": "roofing"
     },
     {
@@ -2248,10 +2352,18 @@
           "to": "roofing@heparmer.com",
           "sent_at": "2026-12-02T11:42:15Z",
           "date_utc": "2026-12-02"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Keep H.E. Parmer Company preview live?",
+          "to": "roofing@heparmer.com",
+          "sent_at": "2026-12-08T02:52:29Z",
+          "date_utc": "2026-12-08"
         }
       ],
-      "last_sent_at": "2026-12-02T11:42:15Z",
-      "last_sent_step": 3,
+      "last_sent_at": "2026-12-08T02:52:29Z",
+      "last_sent_step": 4,
       "demo_views": 20,
       "max_step_reached": 1,
       "test_leads": 0,
@@ -2395,11 +2507,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 106,
+      "demo_views": 108,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T10:49:41.800Z",
+      "last_viewed_at": "2026-12-07T10:50:44.929Z",
       "last_sent_at": "2026-12-03T15:45:41Z",
       "last_sent_step": 3
     },
@@ -2799,11 +2911,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 104,
+      "demo_views": 105,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T10:48:43.849Z",
+      "last_viewed_at": "2026-12-07T10:50:44.653Z",
       "last_sent_at": "2026-12-05T21:13:33Z",
       "last_sent_step": 3
     },
@@ -2867,6 +2979,14 @@
           "to": "customerservice@acmechanix.com",
           "sent_at": "2026-12-03T15:45:36Z",
           "date_utc": "2026-12-03"
+        },
+        {
+          "step": 4,
+          "variant": "a",
+          "subject": "Leaving your A/C Mechanix demo live",
+          "to": "customerservice@acmechanix.com",
+          "sent_at": "2026-12-08T02:52:39Z",
+          "date_utc": "2026-12-08"
         }
       ],
       "deployment_id": "2bca316f-1b74-4c2d-b1af-4f5919566476",
@@ -2876,8 +2996,8 @@
       "test_leads": 0,
       "prod_leads": 0,
       "last_viewed_at": "2026-12-01T02:04:56.997Z",
-      "last_sent_at": "2026-12-03T15:45:36Z",
-      "last_sent_step": 3
+      "last_sent_at": "2026-12-08T02:52:39Z",
+      "last_sent_step": 4
     },
     {
       "prospect_id": "hvac_atlanta_bartlett-hvac",
