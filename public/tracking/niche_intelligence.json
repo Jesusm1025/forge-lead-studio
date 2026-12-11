@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "agent": "00-niche-evaluator",
-  "evaluated_at": "2026-12-10T04:00:30Z",
+  "evaluated_at": "2026-12-11T06:29:34Z",
   "thresholds": {
     "scale_min_step2_delivered": 10,
     "scale_min_demo_engagement_rate": 0.08,
@@ -145,7 +145,7 @@
         "queued_step_1": 0,
         "step2_plus_delivered": 10,
         "engaged_demos": 0,
-        "total_demo_views": 372,
+        "total_demo_views": 374,
         "total_leads_captured": 0,
         "human_replies": 0,
         "bounces": 2,

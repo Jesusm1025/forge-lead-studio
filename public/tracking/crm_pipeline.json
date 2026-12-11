@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-10T04:00:07Z",
+  "updated_at": "2026-12-11T06:29:34Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -2523,11 +2523,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 112,
+      "demo_views": 113,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-09T11:00:43.598Z",
+      "last_viewed_at": "2026-12-10T11:05:05.244Z",
       "last_sent_at": "2026-12-10T04:00:04Z",
       "last_sent_step": 4
     },
@@ -2959,11 +2959,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 109,
+      "demo_views": 110,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-09T11:00:47.105Z",
+      "last_viewed_at": "2026-12-10T11:05:05.452Z",
       "last_sent_at": "2026-12-10T04:00:07Z",
       "last_sent_step": 4
     },
