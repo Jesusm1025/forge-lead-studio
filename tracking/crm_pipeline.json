@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-11T06:29:34Z",
+  "updated_at": "2026-12-12T06:27:07Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -2210,11 +2210,11 @@
       ],
       "last_sent_at": "2026-12-08T02:52:32Z",
       "last_sent_step": 4,
-      "demo_views": 18,
+      "demo_views": 20,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-05T08:23:57.974Z",
+      "last_viewed_at": "2026-12-12T02:09:09.756Z",
       "vertical": "roofing"
     },
     {
@@ -2287,11 +2287,11 @@
       ],
       "last_sent_at": "2026-12-08T02:52:31Z",
       "last_sent_step": 4,
-      "demo_views": 16,
+      "demo_views": 20,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T23:22:45.869Z",
+      "last_viewed_at": "2026-12-12T00:11:01.164Z",
       "vertical": "roofing"
     },
     {
@@ -2364,11 +2364,11 @@
       ],
       "last_sent_at": "2026-12-08T02:52:29Z",
       "last_sent_step": 4,
-      "demo_views": 20,
+      "demo_views": 22,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-05T07:17:24.818Z",
+      "last_viewed_at": "2026-12-11T23:18:26.967Z",
       "vertical": "roofing"
     },
     {
@@ -2523,11 +2523,11 @@
       ],
       "deployment_id": "3f74c6fe-de2f-4cbf-bf18-021bbebf092f",
       "deployed_at": "2026-11-26T00:43:44Z",
-      "demo_views": 113,
+      "demo_views": 115,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-10T11:05:05.244Z",
+      "last_viewed_at": "2026-12-11T11:08:39.211Z",
       "last_sent_at": "2026-12-10T04:00:04Z",
       "last_sent_step": 4
     },
@@ -2959,11 +2959,11 @@
       ],
       "deployment_id": "3cb69389-06a0-4710-a8e0-324035da82be",
       "deployed_at": "2026-11-26T00:43:58Z",
-      "demo_views": 110,
+      "demo_views": 112,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-10T11:05:05.452Z",
+      "last_viewed_at": "2026-12-11T11:08:39.708Z",
       "last_sent_at": "2026-12-10T04:00:07Z",
       "last_sent_step": 4
     },

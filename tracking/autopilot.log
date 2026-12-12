@@ -849,3 +849,18 @@
 [2026-12-11T06:29:34Z] [QUEUE  ] Reference UTC Date: 2026-12-11 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
 [2026-12-11T06:29:34Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
 [2026-12-11T06:29:34Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
+[2026-12-12T06:27:06Z] [START  ] ================ FORGE LEAD STUDIO AUTOPILOT — LIVE AUTOPILOT ================
+[2026-12-12T06:27:06Z] [AUTH   ] Loaded sender credentials via env:SENDER_CREDENTIALS_JSON.
+[2026-12-12T06:27:07Z] [TELEMETRY] Quality Roofing & Restoration (roofing_nashville_quality-rrc): views=20 (prev 18), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-12T06:27:07Z] [TELEMETRY] Mr. GoodRoof (roofing_nashville_mr-goodroof): views=20 (prev 16), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-12T06:27:07Z] [TELEMETRY] H.E. Parmer Company (roofing_nashville_he-parmer): views=22 (prev 20), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-12T06:27:07Z] [TELEMETRY] Reliable Air LLC (hvac_phoenix_reliable-air): views=115 (prev 113), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-12T06:27:07Z] [TELEMETRY] The A/C Guy of Tampa Bay Inc. (hvac_tampa_ac-guy-tampa): views=112 (prev 110), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-12T06:27:07Z] [CRM    ] Merged KV telemetry updates for 5 prospect(s) into /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json.
+[2026-12-12T06:27:07Z] [TEL-OK ] Worker KV stats pulled: 31 active keys | CRM updated: 5 | Hot demo views: 0
+[2026-12-12T06:27:07Z] [IMAP   ] Connecting to imap.gmail.com:993 as forgeleadstudio@gmail.com (lookback 14d since 28-Nov-2026)...
+[2026-12-12T06:27:07Z] [IMAP   ] Login OK. Found 0 inbox messages since 28-Nov-2026; inspecting 0 recent messages.
+[2026-12-12T06:27:07Z] [IMAP-OK] Scanned 0 messages | New Replies: 0 | Unsubscribes: 0 | Bounces: 0
+[2026-12-12T06:27:07Z] [QUEUE  ] Reference UTC Date: 2026-12-12 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
+[2026-12-12T06:27:07Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
+[2026-12-12T06:27:07Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
