@@ -970,3 +970,12 @@
 [2026-12-19T17:29:58Z] [QUEUE  ] Reference UTC Date: 2026-12-19 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
 [2026-12-19T17:29:58Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
 [2026-12-19T17:29:58Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
+[2026-12-20T17:39:21Z] [START  ] ================ FORGE LEAD STUDIO AUTOPILOT — LIVE AUTOPILOT ================
+[2026-12-20T17:39:21Z] [AUTH   ] Loaded sender credentials via env:SENDER_CREDENTIALS_JSON.
+[2026-12-20T17:39:22Z] [TEL-OK ] Worker KV stats pulled: 31 active keys | CRM updated: 0 | Hot demo views: 0
+[2026-12-20T17:39:22Z] [IMAP   ] Connecting to imap.gmail.com:993 as forgeleadstudio@gmail.com (lookback 14d since 06-Dec-2026)...
+[2026-12-20T17:39:23Z] [IMAP   ] Login OK. Found 0 inbox messages since 06-Dec-2026; inspecting 0 recent messages.
+[2026-12-20T17:39:23Z] [IMAP-OK] Scanned 0 messages | New Replies: 0 | Unsubscribes: 0 | Bounces: 0
+[2026-12-20T17:39:23Z] [QUEUE  ] Reference UTC Date: 2026-12-20 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
+[2026-12-20T17:39:23Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
+[2026-12-20T17:39:23Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
