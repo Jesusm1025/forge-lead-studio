@@ -1004,3 +1004,15 @@
 [2026-12-22T19:51:09Z] [QUEUE  ] Reference UTC Date: 2026-12-22 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
 [2026-12-22T19:51:09Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
 [2026-12-22T19:51:09Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
+[2026-12-23T19:30:26Z] [START  ] ================ FORGE LEAD STUDIO AUTOPILOT — LIVE AUTOPILOT ================
+[2026-12-23T19:30:26Z] [AUTH   ] Loaded sender credentials via env:SENDER_CREDENTIALS_JSON.
+[2026-12-23T19:30:27Z] [TELEMETRY] Reliable Air LLC (hvac_phoenix_reliable-air): views=134 (prev 132), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-23T19:30:27Z] [TELEMETRY] The A/C Guy of Tampa Bay Inc. (hvac_tampa_ac-guy-tampa): views=130 (prev 128), max_step=1/4, test_leads=0, prod_leads=0
+[2026-12-23T19:30:27Z] [CRM    ] Merged KV telemetry updates for 2 prospect(s) into /home/runner/work/forge-lead-studio/forge-lead-studio/tracking/crm_pipeline.json.
+[2026-12-23T19:30:27Z] [TEL-OK ] Worker KV stats pulled: 31 active keys | CRM updated: 2 | Hot demo views: 0
+[2026-12-23T19:30:27Z] [IMAP   ] Connecting to imap.gmail.com:993 as forgeleadstudio@gmail.com (lookback 14d since 09-Dec-2026)...
+[2026-12-23T19:30:28Z] [IMAP   ] Login OK. Found 0 inbox messages since 09-Dec-2026; inspecting 0 recent messages.
+[2026-12-23T19:30:28Z] [IMAP-OK] Scanned 0 messages | New Replies: 0 | Unsubscribes: 0 | Bounces: 0
+[2026-12-23T19:30:28Z] [QUEUE  ] Reference UTC Date: 2026-12-23 | Quota used: 0/15 | Due follow-ups: 0 | Queued Step 1: 0 | Upcoming: 0 | Skipped/Halted: 44
+[2026-12-23T19:30:28Z] [AGENT00] Niche verdicts: roofing=TESTING (S2+=30, eng=3.3%, rep=0.0%), hvac=TESTING (S2+=10, eng=0.0%, rep=0.0%)
+[2026-12-23T19:30:28Z] [DONE   ] AutoPilot complete | Mode=LIVE AUTOPILOT | Dispatched=0 | Deferred=0 | Quota=0/15 | NicheAlerts=0
