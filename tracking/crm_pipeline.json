@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-26T17:58:19Z",
+  "updated_at": "2026-12-27T18:24:20Z",
   "prospects": [
     {
       "prospect_id": "roofing_austin_austin-roofing-company",
@@ -279,11 +279,11 @@
       "last_sent_at": "2026-12-06T21:10:09Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 14,
+      "demo_views": 15,
       "max_step_reached": 3,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-24T16:13:59.289Z",
+      "last_viewed_at": "2026-12-27T17:12:41.653Z",
       "vertical": "roofing",
       "last_view_alerted_views": 7,
       "last_alerted_step": 3,
@@ -357,11 +357,11 @@
       "last_sent_at": "2026-12-06T21:10:06Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 12,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-15T04:11:35.970Z",
+      "last_viewed_at": "2026-12-26T18:39:34.214Z",
       "vertical": "roofing"
     },
     {
@@ -432,11 +432,11 @@
       "last_sent_at": "2026-12-06T21:10:02Z",
       "last_sent_step": 4,
       "telemetry_enabled": true,
-      "demo_views": 12,
+      "demo_views": 13,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-02T06:42:27.150Z",
+      "last_viewed_at": "2026-12-27T17:15:39.699Z",
       "vertical": "roofing"
     },
     {
@@ -1770,11 +1770,11 @@
       ],
       "last_sent_at": "2026-12-08T02:52:28Z",
       "last_sent_step": 4,
-      "demo_views": 14,
+      "demo_views": 15,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T07:10:24.754Z",
+      "last_viewed_at": "2026-12-27T13:27:07.542Z",
       "vertical": "roofing"
     },
     {
@@ -2659,11 +2659,11 @@
       ],
       "deployment_id": "db3a935e-7d52-4855-b221-703a878cee45",
       "deployed_at": "2026-11-26T00:43:46Z",
-      "demo_views": 8,
+      "demo_views": 9,
       "max_step_reached": 1,
       "test_leads": 0,
       "prod_leads": 0,
-      "last_viewed_at": "2026-12-06T09:06:17.211Z",
+      "last_viewed_at": "2026-12-27T02:22:24.482Z",
       "last_sent_at": "2026-11-26T22:12:49Z",
       "last_sent_step": 1,
       "bounce_reason": "AutoPilot IMAP DSN detected: Delivery Status Notification (Failure)",
